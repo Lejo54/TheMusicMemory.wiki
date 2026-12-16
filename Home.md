@@ -47,3 +47,16 @@ This is an automatically generated documentation for **Documentation**.
 | [`CatalogClient`](./classes/App/Services/CatalogClient) | Summary of CatalogClient
 All the route for the Catalogue API (here spotify) |
 | [`UserDatabase`](./classes/App/Services/UserDatabase)   | Client de l'API TheMusicMemory (comptes utilisateurs et collections).       |
+
+- [JavaScript](JavaScript)
+
+# Documentation JavaScript
+
+❌ Oops! You're trying to run a package that should be provided by a local binary, but isn't. This is a misconfiguration.
+
+🚫 This is a placeholder published to prevent dependency confusion.
+🔒 It does not contain any usable code.
+
+🧠 Double-check your dependencies or installation instructions.
+
+🔎 Learn more at https://intel.aikido.dev
